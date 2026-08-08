@@ -1,0 +1,723 @@
+{
+    "HELLO": {
+        "gloss": "HELLO",
+        "animation": "hello.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "greeting",
+            "general"
+        ],
+        "description": "Open hand wave near face",
+        "category": "greetings",
+        "hand_shape": "open_palm",
+        "movement": "wave",
+        "location": "face"
+    },
+    "THANK_YOU": {
+        "gloss": "THANK_YOU",
+        "animation": "thank_you.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "greeting",
+            "polite"
+        ],
+        "description": "Flat hand moves from chin down and out",
+        "category": "polite",
+        "hand_shape": "flat",
+        "movement": "forward_down",
+        "location": "chin"
+    },
+    "PLEASE": {
+        "gloss": "PLEASE",
+        "animation": "please.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "polite"
+        ],
+        "description": "Flat hand rubbing chest in circular motion",
+        "category": "polite",
+        "hand_shape": "flat",
+        "movement": "circular",
+        "location": "chest"
+    },
+    "YES": {
+        "gloss": "YES",
+        "animation": "yes.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "general",
+            "response"
+        ],
+        "description": "Head nod with closed fist bobbing up and down",
+        "category": "response",
+        "hand_shape": "fist",
+        "movement": "nodding",
+        "location": "neutral"
+    },
+    "NO": {
+        "gloss": "NO",
+        "animation": "no.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "general",
+            "response"
+        ],
+        "description": "Index and middle finger tap thumb",
+        "category": "response",
+        "hand_shape": "pinch",
+        "movement": "tapping",
+        "location": "neutral"
+    },
+    "GOOD": {
+        "gloss": "GOOD",
+        "animation": "good.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "general",
+            "adjective"
+        ],
+        "description": "Thumbs up",
+        "category": "adjective",
+        "hand_shape": "thumbs_up",
+        "movement": "static",
+        "location": "neutral"
+    },
+    "BAD": {
+        "gloss": "BAD",
+        "animation": "bad.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "general",
+            "adjective"
+        ],
+        "description": "Thumbs down or flicking hand away",
+        "category": "adjective",
+        "hand_shape": "flat",
+        "movement": "flick",
+        "location": "neutral"
+    },
+    "I": {
+        "gloss": "I",
+        "animation": "i.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "pronoun",
+            "general"
+        ],
+        "description": "Point to chest with index finger",
+        "category": "pronoun",
+        "hand_shape": "index",
+        "movement": "tap",
+        "location": "chest"
+    },
+    "YOU": {
+        "gloss": "YOU",
+        "animation": "you.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "pronoun",
+            "general"
+        ],
+        "description": "Point forward with index finger",
+        "category": "pronoun",
+        "hand_shape": "index",
+        "movement": "point",
+        "location": "neutral"
+    },
+    "WE": {
+        "gloss": "WE",
+        "animation": "we.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "pronoun",
+            "general"
+        ],
+        "description": "Index finger moves from one side of chest to the other",
+        "category": "pronoun",
+        "hand_shape": "index",
+        "movement": "arc",
+        "location": "chest"
+    },
+    "THEY": {
+        "gloss": "THEY",
+        "animation": "they.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "pronoun",
+            "general"
+        ],
+        "description": "Index finger sweeps in an arc towards the side",
+        "category": "pronoun",
+        "hand_shape": "index",
+        "movement": "arc",
+        "location": "neutral"
+    },
+    "GO": {
+        "gloss": "GO",
+        "animation": "go.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.2,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "Index fingers point forward and move forward",
+        "category": "verb",
+        "hand_shape": "index",
+        "movement": "forward",
+        "location": "neutral"
+    },
+    "COME": {
+        "gloss": "COME",
+        "animation": "come.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.2,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "Index fingers point outward and move inwards towards body",
+        "category": "verb",
+        "hand_shape": "index",
+        "movement": "backward",
+        "location": "neutral"
+    },
+    "WANT": {
+        "gloss": "WANT",
+        "animation": "want.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "Open hands move towards body, fingers curling slightly",
+        "category": "verb",
+        "hand_shape": "open_curved",
+        "movement": "pull",
+        "location": "neutral"
+    },
+    "NEED": {
+        "gloss": "NEED",
+        "animation": "need.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "Curved index finger moves downward",
+        "category": "verb",
+        "hand_shape": "hook",
+        "movement": "down",
+        "location": "neutral"
+    },
+    "LIKE": {
+        "gloss": "LIKE",
+        "animation": "like.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "Thumb and middle finger pinch together while pulling away from chest",
+        "category": "verb",
+        "hand_shape": "pinch",
+        "movement": "pull",
+        "location": "chest"
+    },
+    "SCHOOL": {
+        "gloss": "SCHOOL",
+        "animation": "school.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "noun",
+            "education"
+        ],
+        "description": "Clap hands twice",
+        "category": "education",
+        "hand_shape": "flat",
+        "movement": "clap",
+        "location": "neutral"
+    },
+    "COLLEGE": {
+        "gloss": "COLLEGE",
+        "animation": "college.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "noun",
+            "education"
+        ],
+        "description": "Flat hands start together, top hand slides forward and arcs up",
+        "category": "education",
+        "hand_shape": "flat",
+        "movement": "slide_arc",
+        "location": "neutral"
+    },
+    "HOSPITAL": {
+        "gloss": "HOSPITAL",
+        "animation": "hospital.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "noun",
+            "healthcare"
+        ],
+        "description": "Draw a cross on upper arm",
+        "category": "healthcare",
+        "hand_shape": "index",
+        "movement": "cross",
+        "location": "upper_arm"
+    },
+    "DOCTOR": {
+        "gloss": "DOCTOR",
+        "animation": "doctor.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "noun",
+            "healthcare"
+        ],
+        "description": "Tap pulse on wrist with fingers",
+        "category": "healthcare",
+        "hand_shape": "fingers",
+        "movement": "tap",
+        "location": "wrist"
+    },
+    "MEDICINE": {
+        "gloss": "MEDICINE",
+        "animation": "medicine.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "noun",
+            "healthcare"
+        ],
+        "description": "Middle finger wiggles in open palm",
+        "category": "healthcare",
+        "hand_shape": "middle_finger",
+        "movement": "wiggle",
+        "location": "palm"
+    },
+    "TOMORROW": {
+        "gloss": "TOMORROW",
+        "animation": "tomorrow.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "time",
+            "general"
+        ],
+        "description": "Thumbs up handshape moves forward from chin",
+        "category": "time",
+        "hand_shape": "thumbs_up",
+        "movement": "forward",
+        "location": "chin"
+    },
+    "YESTERDAY": {
+        "gloss": "YESTERDAY",
+        "animation": "yesterday.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "time",
+            "general"
+        ],
+        "description": "Thumbs up or A-handshape moves backward from chin",
+        "category": "time",
+        "hand_shape": "thumbs_up",
+        "movement": "backward",
+        "location": "chin"
+    },
+    "TODAY": {
+        "gloss": "TODAY",
+        "animation": "today.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "time",
+            "general"
+        ],
+        "description": "Both hands with Y-shape bob down twice",
+        "category": "time",
+        "hand_shape": "Y",
+        "movement": "downward",
+        "location": "neutral"
+    },
+    "MORNING": {
+        "gloss": "MORNING",
+        "animation": "morning.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "time",
+            "general"
+        ],
+        "description": "Flat hand moves up opposite arm",
+        "category": "time",
+        "hand_shape": "flat",
+        "movement": "up",
+        "location": "arm"
+    },
+    "EVENING": {
+        "gloss": "EVENING",
+        "animation": "evening.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "time",
+            "general"
+        ],
+        "description": "Flat hands cross in front of chest moving down",
+        "category": "time",
+        "hand_shape": "flat",
+        "movement": "down_cross",
+        "location": "neutral"
+    },
+    "EAT": {
+        "gloss": "EAT",
+        "animation": "eat.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "Fingertips grouped together tap mouth",
+        "category": "verb",
+        "hand_shape": "grouped",
+        "movement": "tap",
+        "location": "mouth"
+    },
+    "DRINK": {
+        "gloss": "DRINK",
+        "animation": "drink.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "verb",
+            "general"
+        ],
+        "description": "C-handshape moves to mouth like holding a cup",
+        "category": "verb",
+        "hand_shape": "C",
+        "movement": "tilt",
+        "location": "mouth"
+    },
+    "HELP": {
+        "gloss": "HELP",
+        "animation": "help.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.2,
+        "tags": [
+            "verb",
+            "general",
+            "emergency"
+        ],
+        "description": "Thumbs up hand rests on flat palm, moves up",
+        "category": "verb",
+        "hand_shape": "thumbs_up_flat",
+        "movement": "up",
+        "location": "neutral"
+    },
+    "SORRY": {
+        "gloss": "SORRY",
+        "animation": "sorry.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "polite",
+            "general"
+        ],
+        "description": "Fist rubs chest in circular motion",
+        "category": "polite",
+        "hand_shape": "fist",
+        "movement": "circular",
+        "location": "chest"
+    },
+    "NAME": {
+        "gloss": "NAME",
+        "animation": "name.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "noun",
+            "general"
+        ],
+        "description": "Index and middle fingers tap same fingers of other hand",
+        "category": "noun",
+        "hand_shape": "H",
+        "movement": "tap",
+        "location": "neutral"
+    },
+    "WHAT": {
+        "gloss": "WHAT",
+        "animation": "what.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "question",
+            "general"
+        ],
+        "description": "Open hands palms up, move side to side slightly",
+        "category": "question",
+        "hand_shape": "open",
+        "movement": "shake",
+        "location": "neutral"
+    },
+    "WHERE": {
+        "gloss": "WHERE",
+        "animation": "where.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "question",
+            "general"
+        ],
+        "description": "Index finger pointing up, shaking side to side",
+        "category": "question",
+        "hand_shape": "index",
+        "movement": "shake",
+        "location": "neutral"
+    },
+    "WHEN": {
+        "gloss": "WHEN",
+        "animation": "when.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "question",
+            "time"
+        ],
+        "description": "Index finger circles and lands on tip of other index finger",
+        "category": "question",
+        "hand_shape": "index",
+        "movement": "circle_tap",
+        "location": "neutral"
+    },
+    "HOW": {
+        "gloss": "HOW",
+        "animation": "how.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.2,
+        "tags": [
+            "question",
+            "general"
+        ],
+        "description": "Curved hands touch at knuckles, roll forward",
+        "category": "question",
+        "hand_shape": "curved",
+        "movement": "roll",
+        "location": "neutral"
+    },
+    "EMERGENCY": {
+        "gloss": "EMERGENCY",
+        "animation": "emergency.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.5,
+        "tags": [
+            "noun",
+            "emergency"
+        ],
+        "description": "E-handshape shaken vigorously back and forth",
+        "category": "emergency",
+        "hand_shape": "E",
+        "movement": "shake",
+        "location": "neutral"
+    },
+    "PAIN": {
+        "gloss": "PAIN",
+        "animation": "pain.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.2,
+        "tags": [
+            "noun",
+            "healthcare"
+        ],
+        "description": "Index fingers point at each other and jab inward",
+        "category": "healthcare",
+        "hand_shape": "index",
+        "movement": "jab",
+        "location": "varies"
+    },
+    "MONEY": {
+        "gloss": "MONEY",
+        "animation": "money.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "noun",
+            "general",
+            "banking"
+        ],
+        "description": "Thumb rubbing over fingers like holding cash",
+        "category": "banking",
+        "hand_shape": "rubbing",
+        "movement": "rub",
+        "location": "neutral"
+    },
+    "WORK": {
+        "gloss": "WORK",
+        "animation": "work.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "verb",
+            "workplace"
+        ],
+        "description": "S-hands, one wrist taps the back of other wrist",
+        "category": "workplace",
+        "hand_shape": "S",
+        "movement": "tap",
+        "location": "neutral"
+    },
+    "HOME": {
+        "gloss": "HOME",
+        "animation": "home.glb",
+        "language": "ISL",
+        "variant": "standard",
+        "validation_status": "demo",
+        "review_source": "demo_data",
+        "duration": 1.0,
+        "tags": [
+            "noun",
+            "general"
+        ],
+        "description": "Fingers grouped together, tap mouth then cheek",
+        "category": "noun",
+        "hand_shape": "grouped",
+        "movement": "tap",
+        "location": "face"
+    }
+}

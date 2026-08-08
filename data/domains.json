@@ -1,0 +1,55 @@
+{
+  "general": {
+    "name": "General",
+    "description": "General conversation",
+    "priority_vocabulary": [],
+    "ui_modifications": {}
+  },
+  "education": {
+    "name": "Education",
+    "description": "School and college context",
+    "priority_vocabulary": ["SCHOOL", "COLLEGE", "TEACHER", "STUDENT", "CLASS", "EXAM", "BOOK"],
+    "ui_modifications": {}
+  },
+  "healthcare": {
+    "name": "Healthcare",
+    "description": "Medical settings",
+    "priority_vocabulary": ["DOCTOR", "HOSPITAL", "MEDICINE", "NURSE", "PAIN", "SICK"],
+    "ui_modifications": {}
+  },
+  "emergency": {
+    "name": "Emergency",
+    "description": "Emergency situations",
+    "priority_vocabulary": ["HELP", "EMERGENCY", "PAIN", "DOCTOR", "HOSPITAL"],
+    "ui_modifications": {
+      "font_size_multiplier": 1.5,
+      "animation_speed": 0.75,
+      "high_contrast": true,
+      "simplified_ui": true
+    }
+  },
+  "railway": {
+    "name": "Railway",
+    "description": "Train and station context",
+    "priority_vocabulary": ["TRAIN", "TICKET", "PLATFORM", "STATION", "TIME", "DELAY"],
+    "ui_modifications": {}
+  },
+  "banking": {
+    "name": "Banking",
+    "description": "Bank and finance context",
+    "priority_vocabulary": ["MONEY", "BANK", "ACCOUNT", "CASH", "CARD", "SIGNATURE"],
+    "ui_modifications": {}
+  },
+  "workplace": {
+    "name": "Workplace",
+    "description": "Office and professional context",
+    "priority_vocabulary": ["WORK", "OFFICE", "BOSS", "MEETING", "SALARY", "TIME"],
+    "ui_modifications": {}
+  },
+  "government": {
+    "name": "Government",
+    "description": "Public services context",
+    "priority_vocabulary": ["OFFICER", "FORM", "SIGN", "OFFICE", "POLICE", "ID"],
+    "ui_modifications": {}
+  }
+}

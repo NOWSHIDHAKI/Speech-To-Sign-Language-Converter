@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Application specific
+data/speech_to_isl.db
+models/
+.env
+assets/animations/*.glb

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Hello, how are you?",
+    "language": "en",
+    "expected_gloss": ["HELLO", "HOW", "YOU"],
+    "category": "greeting"
+  },
+  {
+    "text": "I want to go to school tomorrow.",
+    "language": "en",
+    "expected_gloss": ["TOMORROW", "I", "WANT", "GO", "SCHOOL"],
+    "category": "education"
+  },
+  {
+    "text": "I need to visit the hospital.",
+    "language": "en",
+    "expected_gloss": ["I", "NEED", "GO", "HOSPITAL"],
+    "category": "healthcare"
+  },
+  {
+    "text": "Mujhe college jaana hai.",
+    "language": "hinglish",
+    "expected_gloss": ["I", "NEED", "GO", "COLLEGE"],
+    "category": "education"
+  },
+  {
+    "text": "Kal mujhe doctor se milna hai.",
+    "language": "hinglish",
+    "expected_gloss": ["TOMORROW", "I", "NEED", "DOCTOR", "MEET"],
+    "category": "healthcare"
+  },
+  {
+    "text": "Mujhe tomorrow school jaana hai.",
+    "language": "hinglish",
+    "expected_gloss": ["TOMORROW", "I", "NEED", "GO", "SCHOOL"],
+    "category": "education"
+  }
+]

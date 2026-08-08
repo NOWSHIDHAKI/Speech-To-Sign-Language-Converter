@@ -1,0 +1,62 @@
+{
+  "SCHOOL": {
+    "standard": {
+      "description": "Standard ISL sign for school",
+      "regions": ["pan-India"],
+      "validation_status": "demo"
+    },
+    "delhi": {
+      "description": "Delhi regional variant",
+      "regions": ["Delhi", "North India"],
+      "validation_status": "demo"
+    }
+  },
+  "WATER": {
+    "standard": {
+      "description": "Standard ISL sign for water",
+      "regions": ["pan-India"],
+      "validation_status": "demo"
+    },
+    "south": {
+      "description": "Southern regional variant",
+      "regions": ["Kerala", "Tamil Nadu"],
+      "validation_status": "demo"
+    }
+  },
+  "MOTHER": {
+    "standard": {
+      "description": "Standard ISL sign for mother",
+      "regions": ["pan-India"],
+      "validation_status": "demo"
+    },
+    "mumbai": {
+      "description": "Mumbai local variant",
+      "regions": ["Maharashtra"],
+      "validation_status": "demo"
+    }
+  },
+  "FATHER": {
+    "standard": {
+      "description": "Standard ISL sign for father",
+      "regions": ["pan-India"],
+      "validation_status": "demo"
+    },
+    "kolkata": {
+      "description": "Kolkata local variant",
+      "regions": ["West Bengal"],
+      "validation_status": "demo"
+    }
+  },
+  "TEA": {
+    "standard": {
+      "description": "Standard ISL sign for tea",
+      "regions": ["pan-India"],
+      "validation_status": "demo"
+    },
+    "northeast": {
+      "description": "Northeast regional variant",
+      "regions": ["Assam", "Meghalaya"],
+      "validation_status": "demo"
+    }
+  }
+}
